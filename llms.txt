@@ -8,6 +8,7 @@ Mantenimiento: este índice se regenera automáticamente cuando se publica un po
 
 ## Posts
 
+- [Prohibir la IA no protege a nadie: lo que la educación médica tiene que cambiar antes de 2032](https://blog.simacademy.lat/posts/2026-12-05-prohibir-la-ia-no-protege-a-nadie.html): El 42 % de las habilidades para el trabajo cambiará en cinco años. Por qué hay que enseñar a usar la IA con criterio en lugar de prohibirla, y cómo la simulación entrena las competencias humanas que más se necesitan.
 - [Evaluación de competencias en residencia médica con simulación: cómo construir un programa longitudinal](https://blog.simacademy.lat/posts/2026-08-04-evaluacion-competencias-residencia-medica-simulacion.html): Guía práctica para jefes de enseñanza y programas de residencia: diseña un sistema longitudinal de evaluación de competencias con simulación, OSCE y portafolios.
 - [Cómo construir un escenario clínico simulado paso a paso](https://blog.simacademy.lat/posts/2026-06-23-como-construir-un-escenario-clinico-simulado-paso-a-paso.html): Guía operativa para diseñar escenarios de simulación clínica — del objetivo de aprendizaje al script del paciente simulado, checkpoints, errores frecuentes y rúbrica de evaluación.
 - [Simulación interprofesional: por qué entrenar al equipo, no al individuo](https://blog.simacademy.lat/posts/2026-06-08-simulacion-interprofesional-entrenar-al-equipo.html): El error clínico rara vez es culpa de una sola persona; es un fallo del sistema. Por qué la simulación interprofesional es la estrategia más efectiva para reducir eventos adversos.
